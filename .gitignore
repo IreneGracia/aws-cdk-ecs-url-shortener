@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# CDK build output (contains AWS account ID / ARNs)
+cdk.out/
+.cdk.staging/
+# CDK lookup cache (contains AWS account ID, VPC & subnet IDs)
+cdk.context.json
+
+# Secrets / local env
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
